@@ -1,2 +1,2 @@
-# Funcionalidade de longin:
-Exemplo de como funcinon a nosso sistema de login com o usuario.
+# Funcionalidade de login:
+Exemplo de como funcinona nosso sistema de login com o usuario.
